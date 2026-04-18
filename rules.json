@@ -1,0 +1,36 @@
+{
+  "loan_rules": {
+    "personal_loan": {
+      "min_age": 21,
+      "max_age": 60,
+      "min_income_monthly": 25000,
+      "min_credit_score": 650,
+      "max_existing_emis_ratio": 0.5,
+      "min_employment_years": 1,
+      "allowed_employment_types": ["salaried", "self-employed", "business"]
+    },
+    "home_loan": {
+      "min_age": 21,
+      "max_age": 60,
+      "min_income_monthly": 40000,
+      "min_credit_score": 700,
+      "max_existing_emis_ratio": 0.5,
+      "min_employment_years": 2,
+      "allowed_employment_types": ["salaried", "self-employed", "business"]
+    },
+    "car_loan": {
+      "min_age": 21,
+      "max_age": 60,
+      "min_income_monthly": 20000,
+      "min_credit_score": 620,
+      "max_existing_emis_ratio": 0.5,
+      "min_employment_years": 1,
+      "allowed_employment_types": ["salaried", "self-employed", "business"]
+    }
+  },
+  "conditional_eligibility_thresholds": {
+    "credit_score_buffer": 30,
+    "income_buffer_ratio": 0.85,
+    "employment_years_buffer": 0.5
+  }
+}

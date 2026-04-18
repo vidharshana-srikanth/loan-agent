@@ -1,0 +1,6 @@
+name,age,monthly_income,credit_score,employment_type,employment_years,existing_emis,loan_type,loan_amount
+Rahul,28,50000,720,salaried,3,10000,personal_loan,200000
+Priya,35,80000,780,salaried,5,20000,home_loan,1500000
+Arun,40,30000,650,self-employed,2,8000,car_loan,300000
+Meena,26,22000,630,salaried,1,5000,car_loan,150000
+Vijay,45,35000,580,business,6,18000,personal_loan,300000
